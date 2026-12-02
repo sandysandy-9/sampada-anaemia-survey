@@ -1,0 +1,45 @@
+state,field,extracted_value,pdf_verified_value,result
+India,State/UT,India,India,MATCH
+India,Prevalence_percent,55.9,55.9,MATCH
+India,CI_lower,53.6,53.6,MATCH
+India,CI_upper,58.2,58.2,MATCH
+Andhra Pradesh,State/UT,Andhra Pradesh,Andhra Pradesh,MATCH
+Andhra Pradesh,Prevalence_percent,68.5,68.5,MATCH
+Andhra Pradesh,CI_lower,63.2,63.2,MATCH
+Andhra Pradesh,CI_upper,73.8,73.8,MATCH
+Assam,State/UT,Assam,Assam,MATCH
+Assam,Prevalence_percent,71.9,71.9,MATCH
+Assam,CI_lower,61.8,61.8,MATCH
+Assam,CI_upper,81.9,81.9,MATCH
+Bihar,State/UT,Bihar,Bihar,MATCH
+Bihar,Prevalence_percent,65.5,65.5,MATCH
+Bihar,CI_lower,55.1,55.1,MATCH
+Bihar,CI_upper,75.8,75.8,MATCH
+Gujarat,State/UT,Gujarat,Gujarat,MATCH
+Gujarat,Prevalence_percent,66.2,66.2,MATCH
+Gujarat,CI_lower,51.0,51.0,MATCH
+Gujarat,CI_upper,81.5,81.5,MATCH
+Kerala,State/UT,Kerala,Kerala,MATCH
+Kerala,Prevalence_percent,29.1,29.1,MATCH
+Kerala,CI_lower,25.4,25.4,MATCH
+Kerala,CI_upper,32.9,32.9,MATCH
+Maharashtra,State/UT,Maharashtra,Maharashtra,MATCH
+Maharashtra,Prevalence_percent,52.5,52.5,MATCH
+Maharashtra,CI_lower,47.7,47.7,MATCH
+Maharashtra,CI_upper,57.3,57.3,MATCH
+Tamil Nadu,State/UT,Tamil Nadu,Tamil Nadu,MATCH
+Tamil Nadu,Prevalence_percent,52.8,52.8,MATCH
+Tamil Nadu,CI_lower,47.9,47.9,MATCH
+Tamil Nadu,CI_upper,57.6,57.6,MATCH
+Telangana,State/UT,Telangana,Telangana,MATCH
+Telangana,Prevalence_percent,54.0,54.0,MATCH
+Telangana,CI_lower,45.1,45.1,MATCH
+Telangana,CI_upper,62.8,62.8,MATCH
+Uttar Pradesh,State/UT,Pradesh anaemiaUttar,Uttar Pradesh,MISMATCH (PDF typo + line-wrap reversal)
+Uttar Pradesh,Prevalence_percent,50.2,50.2,MATCH
+Uttar Pradesh,CI_lower,40.9,40.9,MATCH
+Uttar Pradesh,CI_upper,59.4,59.4,MATCH
+West Bengal,State/UT,West Bengal,West Bengal,MATCH
+West Bengal,Prevalence_percent,72.4,72.4,MATCH
+West Bengal,CI_lower,65.4,65.4,MATCH
+West Bengal,CI_upper,79.5,79.5,MATCH

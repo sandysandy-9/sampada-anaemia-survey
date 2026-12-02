@@ -1,0 +1,7 @@
+# Public Explainer: Understanding ICMR's New SAMPADA Anaemia Survey
+
+This chart ranks 35 Indian states and union territories by anaemia prevalence among **non-pregnant, non-lactating women aged 15–49 years** using data from ICMR–NIN's **SAMPADA 2023–25** survey. Nationally, **55.9%** of women in this group had anaemia, while **Tamil Nadu recorded 52.8%**. Prevalence ranged widely across the country, from **29.1%** in Kerala to **81.2%** in the Andaman and Nicobar Islands.
+
+The state rankings provide a useful snapshot of where anaemia burden appears higher or lower under SAMPADA's standardized survey protocol. However, rankings alone do not tell the whole story: every state estimate carries a margin of uncertainty (95% confidence interval), so states with similar percentages and overlapping intervals—such as Tamil Nadu (52.8%), Maharashtra (52.5%), and Delhi (52.5%)—may not truly differ from one another.
+
+Crucially, **SAMPADA (2023–25) cannot be directly compared with NFHS-5 (2019–21)**. SAMPADA measured haemoglobin from venous blood using automated laboratory analysers, applied updated WHO (2024) cut-offs, and reported non-pregnant, non-lactating women separately. NFHS-5 used finger-prick capillary blood on portable HemoCue devices and pooled pregnant, breastfeeding, and non-pregnant women in its headline figure. Because the measurement methods and groups differ, differences between the two surveys must **not** be read as a definite increase or decrease in anaemia.
